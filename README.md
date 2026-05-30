@@ -10,18 +10,18 @@ license: mit
 base_network: null
 source_repos:
   - benthomasson/ftl-reasons
-beliefs_total: 49
-beliefs_in: 49
+beliefs_total: 90
+beliefs_in: 90
 beliefs_out: 0
-premises: 19
-derived: 30
+premises: 49
+derived: 41
 nogoods: 0
-generator: ftl-reasons/0.40.0
+generator: ftl-reasons/0.42.0
 ---
 
 # EEM Expert
 
-Expert knowledge base for explaining External Epistemic Memory (EEM) to humans and LLM-based agents. Contains 49 justified beliefs covering what EEM is, how it works, why it matters, and empirical evidence for its effectiveness.
+Expert knowledge base for explaining External Epistemic Memory (EEM) to humans and LLM-based agents. Contains 90 justified beliefs covering what EEM is, how it works, why it matters, and empirical evidence for its effectiveness.
 
 ## What is this?
 
@@ -31,22 +31,25 @@ This is an **External Epistemic Memory** (EEM) — a model-agnostic knowledge ba
 
 | Metric | Value |
 |--------|-------|
-| Total beliefs | 49 |
-| Status | 49 IN / 0 OUT |
-| Premises (observations) | 19 |
-| Derived (justified conclusions) | 30 |
+| Total beliefs | 90 |
+| Status | 90 IN / 0 OUT |
+| Premises (observations) | 49 |
+| Derived (justified conclusions) | 41 |
 | Nogoods (contradictions) | 0 |
 | Retraction rate | 0% |
-| Max derivation depth | 3 |
+| Max derivation depth | 5 |
 
 ## Domain Coverage
 
 - **What EEM is**: three load-bearing properties (external, epistemic, memory), formal definition
-- **How EEM differs from alternatives**: vs RAG, vs context/conversation history, vs parametric knowledge
+- **How EEM differs from alternatives**: vs RAG, vs context/conversation history, vs parametric knowledge, vs knowledge graphs
 - **TMS architecture**: Doyle 1979 foundations, SL justifications, retraction cascades, nogoods, backtracking
-- **Empirical evidence**: ablation studies, dual-path validation, confidence unreliability, model compensation
+- **Empirical evidence**: ablation studies, dual-path validation, confidence unreliability, model compensation, six-domain validation
 - **Design principles**: derive-then-review, cognitive budget, wide-not-deep, generate-and-critique
 - **Practical workflows**: expert pipeline, how agents use EEM, how humans use EEM, multi-agent belief tracking
+- **Construction & cost**: amortization argument, automated overnight construction, construction cost measurements
+- **Staleness & maintenance**: staleness detection, source change tracking, stale belief workflows
+- **Getting started**: installation, CLI interface, quick start, HTTP endpoint access
 
 ## How to Use
 
@@ -83,7 +86,7 @@ Any LLM agent that can call `reasons search`, `reasons show`, and `reasons expla
 
 ## Sources
 
-Built from exploration of [benthomasson/ftl-reasons](https://github.com/benthomasson/ftl-reasons) and empirical studies across 40+ expert knowledge bases ranging from 237 to 12,731 beliefs.
+Built from exploration of [benthomasson/ftl-reasons](https://github.com/benthomasson/ftl-reasons) and empirical studies across 40+ expert knowledge bases ranging from 237 to 13,511 beliefs.
 
 ## Files
 
@@ -95,9 +98,9 @@ Built from exploration of [benthomasson/ftl-reasons](https://github.com/benthoma
 
 ## Quality
 
-- All 49 beliefs are IN (none retracted)
-- 19 premises grounded in direct observations and published research
-- 30 derived beliefs justified from premises via SL justifications
+- All 90 beliefs are IN (none retracted)
+- 49 premises grounded in direct observations and published research
+- 41 derived beliefs justified from premises via SL justifications
 - 0 nogoods — no contradictions detected
 - Built and reviewed using ftl-reasons derive and review-beliefs pipeline
 
